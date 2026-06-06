@@ -1,0 +1,16 @@
+{
+    "step": 299,
+    "traffic_light": "J8",
+    "lane_densities": {
+        "E8_0": 4,
+        "E8_1": 0,
+        "E8_2": 0
+    },
+    "active_lane_count": 1,
+    "total_density": 4,
+    "current_phase": 2,
+    "best_lane": "E8_0",
+    "best_density": 4,
+    "green_time": 120,
+    "controller": "ASTA_ADAPTIVE"
+}

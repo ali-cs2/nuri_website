@@ -1,0 +1,13 @@
+path: <PROJECT_ROOT>\dataset\extracted_yolov8_datasets\SmartSignalAI_AI_3.v1i.yolov8
+train: train/images
+val: valid/images
+test: test/images
+nc: 7
+names:
+- Ambulance
+- Bus
+- Fire_truck
+- Motorcycle
+- Police
+- Truck
+- car

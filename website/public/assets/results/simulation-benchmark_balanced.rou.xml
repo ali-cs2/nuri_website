@@ -1,0 +1,43 @@
+<routes>
+
+    <!-- Vehicle Types -->
+
+    <vType id="car_blue" accel="1.0" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13" guiShape="passenger" color="0.2,0.2,0.8"/>
+    <vType id="car_white" accel="1.0" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13" guiShape="passenger" color="1,1,1"/>
+    <vType id="car_black" accel="1.0" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13" guiShape="passenger" color="0.1,0.1,0.1"/>
+    <vType id="car_gray" accel="1.0" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13" guiShape="passenger" color="0.5,0.5,0.5"/>
+
+    <vType id="truck" accel="0.6" decel="4.0" sigma="0.6" length="8" minGap="3" maxSpeed="9" guiShape="truck" color="0.4,0.4,0.4"/>
+    <vType id="bus" accel="0.7" decel="4.0" sigma="0.6" length="10" minGap="3" maxSpeed="10" guiShape="bus" color="0.9,0.9,0.9"/>
+    <vType id="motorcycle" accel="1.5" decel="4.5" sigma="0.4" length="2" minGap="1" maxSpeed="15" guiShape="motorcycle" color="0.1,0.1,0.1"/>
+
+    <!-- Balanced Routes -->
+
+    <route id="outer_loop" edges="E9 E10 E11 E4 E5 E6 E7 E8"/>
+    <route id="middle_top" edges="E10 E12 E15 E5"/>
+    <route id="middle_bottom" edges="E8 E14 E13 E7"/>
+
+    <!-- New Entry / Exit Route -->
+    <route id="new_entry_exit_route" edges="E34 E35 E36 E37"/>
+
+    <!-- Balanced Traffic - Reduced Density -->
+
+    <flow id="cars_outer_blue" type="car_blue" route="outer_loop" begin="0" end="3000" probability="0.04"/>
+    <flow id="cars_outer_white" type="car_white" route="outer_loop" begin="0" end="3000" probability="0.03"/>
+    <flow id="cars_outer_gray" type="car_gray" route="outer_loop" begin="0" end="3000" probability="0.03"/>
+
+    <flow id="cars_top_white" type="car_white" route="middle_top" begin="0" end="3000" probability="0.04"/>
+    <flow id="cars_top_black" type="car_black" route="middle_top" begin="0" end="3000" probability="0.03"/>
+    <flow id="cars_top_gray" type="car_gray" route="middle_top" begin="0" end="3000" probability="0.03"/>
+
+    <flow id="cars_bottom_blue" type="car_blue" route="middle_bottom" begin="0" end="3000" probability="0.04"/>
+    <flow id="cars_bottom_white" type="car_white" route="middle_bottom" begin="0" end="3000" probability="0.03"/>
+    <flow id="cars_bottom_black" type="car_black" route="middle_bottom" begin="0" end="3000" probability="0.03"/>
+
+    <flow id="new_road_cars_balanced" type="car_white" route="new_entry_exit_route" begin="0" end="3000" probability="0.04"/>
+
+    <flow id="trucks_outer" type="truck" route="outer_loop" begin="0" end="3000" probability="0.02"/>
+    <flow id="buses_top" type="bus" route="middle_top" begin="0" end="3000" probability="0.015"/>
+    <flow id="motorcycles_bottom" type="motorcycle" route="middle_bottom" begin="0" end="3000" probability="0.04"/>
+
+</routes>
