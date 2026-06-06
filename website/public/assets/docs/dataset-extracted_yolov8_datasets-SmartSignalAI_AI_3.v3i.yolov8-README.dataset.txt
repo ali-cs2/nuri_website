@@ -1,6 +1,0 @@
-# SmartSignalAI_AI_3 > 2026-06-04 9:11pm
-https://universe.roboflow.com/alis-vgc0k/smartsignalai_ai_3
-
-Provided by a Roboflow user
-License: CC BY 4.0
-
