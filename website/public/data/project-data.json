@@ -1,0 +1,557 @@
+{
+  "generatedAt": "2026-06-06T08:52:24.593Z",
+  "sourceNotes": [
+    "YOLO metrics are parsed from outputs/training_summary.txt and outputs/v3_training_summary.txt.",
+    "Detection trends are parsed from outputs/model_test_report.csv and outputs/v3_model_test_report.csv.",
+    "Live dashboard values are parsed from metrics/live_metrics.json.",
+    "No fixed-cycle vs adaptive benchmark CSV with waiting-time/throughput comparisons was found during generation."
+  ],
+  "yolo": {
+    "activeRun": "v3 trained model",
+    "metricCards": [
+      {
+        "label": "Precision",
+        "value": 0.841451,
+        "format": "decimal"
+      },
+      {
+        "label": "Recall",
+        "value": 0.170635,
+        "format": "decimal"
+      },
+      {
+        "label": "mAP50",
+        "value": 0.202404,
+        "format": "decimal"
+      },
+      {
+        "label": "mAP50-95",
+        "value": 0.104885,
+        "format": "decimal"
+      },
+      {
+        "label": "Raw frames tested",
+        "value": 266,
+        "format": "number"
+      },
+      {
+        "label": "Total detections",
+        "value": 936,
+        "format": "number"
+      }
+    ],
+    "trainingComparison": [
+      {
+        "run": "Initial run",
+        "trainImages": 5,
+        "precision": 0.002597,
+        "recall": 0.003968,
+        "map50": 0.000065,
+        "detections": 0
+      },
+      {
+        "run": "v3 trained model",
+        "trainImages": 40,
+        "precision": 0.841451,
+        "recall": 0.170635,
+        "map50": 0.202404,
+        "detections": 936
+      }
+    ],
+    "detectionTrend": [
+      {
+        "frame": "frame_0000.jpg",
+        "index": 0,
+        "detections": 1
+      },
+      {
+        "frame": "frame_0002.jpg",
+        "index": 1,
+        "detections": 1
+      },
+      {
+        "frame": "frame_0003.jpg",
+        "index": 2,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0004.jpg",
+        "index": 3,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0005.jpg",
+        "index": 4,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0006.jpg",
+        "index": 5,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0008.jpg",
+        "index": 6,
+        "detections": 1
+      },
+      {
+        "frame": "frame_0009.jpg",
+        "index": 7,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0010.jpg",
+        "index": 8,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0011.jpg",
+        "index": 9,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0012.jpg",
+        "index": 10,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0013.jpg",
+        "index": 11,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0014.jpg",
+        "index": 12,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0015.jpg",
+        "index": 13,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0016.jpg",
+        "index": 14,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0017.jpg",
+        "index": 15,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0018.jpg",
+        "index": 16,
+        "detections": 10
+      },
+      {
+        "frame": "frame_0019.jpg",
+        "index": 17,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0020.jpg",
+        "index": 18,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0021.jpg",
+        "index": 19,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0022.jpg",
+        "index": 20,
+        "detections": 1
+      },
+      {
+        "frame": "frame_0023.jpg",
+        "index": 21,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0024.jpg",
+        "index": 22,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0025.jpg",
+        "index": 23,
+        "detections": 1
+      },
+      {
+        "frame": "frame_0026.jpg",
+        "index": 24,
+        "detections": 1
+      },
+      {
+        "frame": "frame_0027.jpg",
+        "index": 25,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0028.jpg",
+        "index": 26,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0029.jpg",
+        "index": 27,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0030.jpg",
+        "index": 28,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0031.jpg",
+        "index": 29,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0032.jpg",
+        "index": 30,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0033.jpg",
+        "index": 31,
+        "detections": 8
+      },
+      {
+        "frame": "frame_0034.jpg",
+        "index": 32,
+        "detections": 7
+      },
+      {
+        "frame": "frame_0035.jpg",
+        "index": 33,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0036.jpg",
+        "index": 34,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0037.jpg",
+        "index": 35,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0038.jpg",
+        "index": 36,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0039.jpg",
+        "index": 37,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0040.jpg",
+        "index": 38,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0041.jpg",
+        "index": 39,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0042.jpg",
+        "index": 40,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0043.jpg",
+        "index": 41,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0044.jpg",
+        "index": 42,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0045.jpg",
+        "index": 43,
+        "detections": 7
+      },
+      {
+        "frame": "frame_0046.jpg",
+        "index": 44,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0047.jpg",
+        "index": 45,
+        "detections": 7
+      },
+      {
+        "frame": "frame_0048.jpg",
+        "index": 46,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0049.jpg",
+        "index": 47,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0050.jpg",
+        "index": 48,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0051.jpg",
+        "index": 49,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0052.jpg",
+        "index": 50,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0053.jpg",
+        "index": 51,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0054.jpg",
+        "index": 52,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0055.jpg",
+        "index": 53,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0056.jpg",
+        "index": 54,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0057.jpg",
+        "index": 55,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0058.jpg",
+        "index": 56,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0059.jpg",
+        "index": 57,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0060.jpg",
+        "index": 58,
+        "detections": 1
+      },
+      {
+        "frame": "frame_0061.jpg",
+        "index": 59,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0062.jpg",
+        "index": 60,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0063.jpg",
+        "index": 61,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0064.jpg",
+        "index": 62,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0065.jpg",
+        "index": 63,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0066.jpg",
+        "index": 64,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0067.jpg",
+        "index": 65,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0068.jpg",
+        "index": 66,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0069.jpg",
+        "index": 67,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0070.jpg",
+        "index": 68,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0071.jpg",
+        "index": 69,
+        "detections": 2
+      },
+      {
+        "frame": "frame_0072.jpg",
+        "index": 70,
+        "detections": 6
+      },
+      {
+        "frame": "frame_0073.jpg",
+        "index": 71,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0074.jpg",
+        "index": 72,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0075.jpg",
+        "index": 73,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0076.jpg",
+        "index": 74,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0077.jpg",
+        "index": 75,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0078.jpg",
+        "index": 76,
+        "detections": 4
+      },
+      {
+        "frame": "frame_0079.jpg",
+        "index": 77,
+        "detections": 5
+      },
+      {
+        "frame": "frame_0080.jpg",
+        "index": 78,
+        "detections": 3
+      },
+      {
+        "frame": "frame_0081.jpg",
+        "index": 79,
+        "detections": 2
+      }
+    ],
+    "classDistribution": [
+      {
+        "name": "car",
+        "value": 935
+      },
+      {
+        "name": "Bus",
+        "value": 1
+      }
+    ],
+    "averageConfidence": 0.3449358579059826,
+    "totalDetections": 936
+  },
+  "simulation": {
+    "network": "2x2 multi-intersection SUMO grid",
+    "controllers": [
+      "controller/adaptive_controller.py",
+      "controller/fixed_cycle_controller.py"
+    ],
+    "configs": [
+      "simulation/benchmark_balanced.sumocfg",
+      "simulation/benchmark_unbalanced.sumocfg",
+      "simulation/grid2x2.net.xml"
+    ],
+    "fixedCycle": {
+      "green": 30,
+      "yellow": 5,
+      "red": 30
+    },
+    "adaptive": {
+      "minGreen": 10,
+      "cycle": 120,
+      "totalSteps": 300
+    }
+  },
+  "liveMetrics": {
+    "raw": {
+      "step": 299,
+      "traffic_light": "J8",
+      "lane_densities": {
+        "E8_0": 4,
+        "E8_1": 0,
+        "E8_2": 0
+      },
+      "active_lane_count": 1,
+      "total_density": 4,
+      "current_phase": 2,
+      "best_lane": "E8_0",
+      "best_density": 4,
+      "green_time": 120,
+      "controller": "ASTA_ADAPTIVE"
+    },
+    "laneDensities": [
+      {
+        "lane": "E8_0",
+        "vehicles": 4
+      },
+      {
+        "lane": "E8_1",
+        "vehicles": 0
+      },
+      {
+        "lane": "E8_2",
+        "vehicles": 0
+      }
+    ]
+  },
+  "availableResults": [
+    {
+      "name": "YOLO validation curves",
+      "status": "available",
+      "path": "runs/detect/val"
+    },
+    {
+      "name": "YOLO v3 detection CSV",
+      "status": "available",
+      "path": "outputs/v3_model_test_report.csv"
+    },
+    {
+      "name": "Live ASTA metrics JSON",
+      "status": "available",
+      "path": "metrics/live_metrics.json"
+    },
+    {
+      "name": "Fixed-cycle vs adaptive waiting-time benchmark",
+      "status": "not available yet",
+      "path": null
+    },
+    {
+      "name": "Throughput / queue length scenario CSV",
+      "status": "not available yet",
+      "path": null
+    }
+  ]
+}

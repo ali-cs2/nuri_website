@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #030712;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(48, 217, 255, 0.16), transparent 28rem),
+    radial-gradient(circle at 82% 18%, rgba(92, 255, 157, 0.1), transparent 28rem),
+    linear-gradient(180deg, #030712 0%, #06111f 46%, #030712 100%);
+  color: #f4fbff;
+  font-family: var(--font-inter), Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.traffic-grid {
+  background-image:
+    linear-gradient(rgba(48, 217, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(48, 217, 255, 0.08) 1px, transparent 1px);
+  background-size: 52px 52px;
+}
+
+.glass-panel {
+  border: 1px solid rgba(142, 168, 187, 0.18);
+  background: linear-gradient(145deg, rgba(10, 26, 45, 0.82), rgba(3, 7, 18, 0.78));
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+}
+
+.section-shell {
+  width: min(1180px, calc(100vw - 32px));
+  margin: 0 auto;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
